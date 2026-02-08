@@ -1,0 +1,10 @@
+
+{
+  "name": "HealthSentry AI - Smart Symptom Checker",
+  "description": "An advanced AI-powered health companion that provides preliminary symptom triage, anatomical analysis, and local medical resource finding using Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
